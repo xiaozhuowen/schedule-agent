@@ -1,0 +1,2234 @@
+[
+  {
+    "title": "校史与校训",
+    "text": "校训是“厚德健行”。学校前身杭州化学工业学校建于1953年。",
+    "url": "https://info.zjut.edu.cn/zjutinfo/UploadFile/2021/9/24/2020zc.pdf",
+    "keys": [
+      "校训",
+      "校史",
+      "创办",
+      "建校",
+      "成立",
+      "历史",
+      "前身"
+    ],
+    "category": "学校概况"
+  },
+  {
+    "title": "三校区地址",
+    "text": "2026年本科招生章程列出朝晖校区在杭州拱墅区潮王路18号，德胜园在假山路33号。屏峰校区在杭州西湖区留和路288号。莫干山校区在湖州德清县长虹东街999号。",
+    "url": "https://zs.zjut.edu.cn/html/n2553.html",
+    "keys": [
+      "地址",
+      "校址",
+      "几个校区",
+      "哪些校区",
+      "德胜园",
+      "校区在哪",
+      "校区位置"
+    ],
+    "category": "学校概况"
+  },
+  {
+    "title": "借书数量与期限",
+    "text": "本科生可借20册，研究生及在编教职工可借30册。本专科生及研究生借期40天，教师90天。",
+    "url": "https://xszl.lib.zjut.edu.cn/introdzsc.php",
+    "keys": [
+      "借书",
+      "借期",
+      "借多久",
+      "借几",
+      "借多",
+      "借阅量",
+      "借阅规则",
+      "外借",
+      "多少本",
+      "多少册",
+      "借阅期限",
+      "借图书",
+      "借多少",
+      "借几本",
+      "借阅上限"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "图书续借",
+    "text": "到期前可到馆或在官网“我的图书馆”办理，最多续借一次。名下有逾期未还书，或该书已被别人预约时，不能续借。",
+    "url": "https://xszl.lib.zjut.edu.cn/introdzsc.php",
+    "keys": [
+      "续借",
+      "逾期",
+      "超期"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "朝晖·借阅厅",
+    "text": "朝晖馆206、207室为借阅厅，每天08:00–22:00开放。",
+    "url": "https://www.lib.zjut.edu.cn/4071/list.htm",
+    "keys": [
+      "借阅厅",
+      "还书",
+      "开放",
+      "开门",
+      "关门",
+      "闭馆",
+      "开馆",
+      "几点",
+      "营业"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "屏峰·借阅厅",
+    "text": "屏峰馆一楼大厅每天08:00–22:00办理借阅。",
+    "url": "https://www.lib.zjut.edu.cn/4071/list.htm",
+    "keys": [
+      "借阅厅",
+      "还书",
+      "开放",
+      "开门",
+      "关门",
+      "闭馆",
+      "开馆",
+      "几点",
+      "营业"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "莫干山·借还书",
+    "text": "莫干山馆二楼大厅咨询台每天08:00–22:00办理借还，主书库在三楼和五楼。",
+    "url": "https://www.lib.zjut.edu.cn/4071/list.htm",
+    "keys": [
+      "借阅厅",
+      "还书",
+      "开放",
+      "开门",
+      "关门",
+      "闭馆",
+      "开馆",
+      "几点",
+      "营业",
+      "书库"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "朝晖·研讨室",
+    "text": "朝晖馆217室每天08:00–21:45开放。",
+    "url": "https://www.lib.zjut.edu.cn/4071/list.htm",
+    "keys": [
+      "研讨",
+      "小组讨论",
+      "讨论室"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "屏峰·共享空间",
+    "text": "屏峰馆二至六楼设共享空间，每天08:00–22:00开放。",
+    "url": "https://www.lib.zjut.edu.cn/4071/list.htm",
+    "keys": [
+      "共享空间",
+      "研讨",
+      "小组讨论",
+      "讨论室"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "莫干山·研讨室",
+    "text": "莫干山馆四、五楼的研讨室每天08:00–21:00开放。",
+    "url": "https://www.lib.zjut.edu.cn/4071/list.htm",
+    "keys": [
+      "研讨",
+      "小组讨论",
+      "讨论室"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "朝晖·研讨室预约",
+    "text": "在校内网络下，进入“浙江工业大学图书馆”微信公众号，从“我的图书馆”进入“信息共享空间”预约。",
+    "url": "https://xszl.lib.zjut.edu.cn/gcbj/gcbj.pdf",
+    "keys": [
+      "研讨室预约",
+      "预约研讨",
+      "预约朝晖"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "朝晖·自助打印",
+    "text": "朝晖馆三楼期刊、电子阅览室提供自助复印和打印。",
+    "url": "https://xszl.lib.zjut.edu.cn/gcbj/gcbj.pdf",
+    "keys": [
+      "打印",
+      "复印"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "屏峰·自助打印",
+    "text": "屏峰馆二至六楼共享空间的学习中心提供打印、复印和电脑查询。",
+    "url": "https://xszl.lib.zjut.edu.cn/gcbj/gcbj.pdf",
+    "keys": [
+      "打印",
+      "复印"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "图书馆联系电话",
+    "text": "朝晖馆 0571-88320400，屏峰馆 0571-85290128，莫干山馆 0571-88813609。",
+    "url": "https://xszl.lib.zjut.edu.cn/contact.php",
+    "keys": [
+      "电话",
+      "联系",
+      "咨询热线"
+    ],
+    "category": "图书馆"
+  },
+  {
+    "title": "朝晖·校园网报修",
+    "text": "朝晖学生区移动维护可拨0571-56185618或610089，电信维护为88293407。办公区网络维护为88320389。",
+    "url": "https://nic.zjut.edu.cn/",
+    "keys": [
+      "校园网",
+      "宽带",
+      "断网",
+      "网络维修",
+      "网络维护",
+      "连不上网",
+      "网坏",
+      "网络报修"
+    ],
+    "category": "网络与邮箱"
+  },
+  {
+    "title": "屏峰·校园网报修",
+    "text": "屏峰学生区移动维护为610085或610086，电信维护为85290256。办公区网络维护为85290091。",
+    "url": "https://nic.zjut.edu.cn/",
+    "keys": [
+      "校园网",
+      "宽带",
+      "断网",
+      "网络维修",
+      "网络维护",
+      "连不上网",
+      "网坏",
+      "网络报修"
+    ],
+    "category": "网络与邮箱"
+  },
+  {
+    "title": "莫干山·办公区网络",
+    "text": "莫干山办公区网络维护电话为0571-88813091。该条没有学生宿舍号码。",
+    "url": "https://nic.zjut.edu.cn/",
+    "keys": [
+      "校园网",
+      "宽带",
+      "断网",
+      "网络维修",
+      "网络维护",
+      "连不上网",
+      "网坏",
+      "网络报修"
+    ],
+    "category": "网络与邮箱"
+  },
+  {
+    "title": "学校邮箱",
+    "text": "打开工大邮箱登录页，点“邮箱别名设置”，通过统一身份认证后填写别名。登录后可从左上角“切换账号”选默认发信账号。",
+    "url": "https://nic.zjut.edu.cn/2022/1115/c8646a299367/page.htm",
+    "keys": [
+      "邮箱",
+      "邮件",
+      "别名"
+    ],
+    "category": "网络与邮箱"
+  },
+  {
+    "category": "学院导航",
+    "title": "化学工程学院",
+    "text": "化学工程学院的官网入口为 http://www.ce.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "化学工程学院",
+      "化工学院"
+    ],
+    "link": "http://www.ce.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "管理学院",
+    "text": "管理学院的官网入口为 http://www.som.zjut.edu.cn 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "管理学院"
+    ],
+    "link": "http://www.som.zjut.edu.cn"
+  },
+  {
+    "category": "学院导航",
+    "title": "生物工程学院",
+    "text": "生物工程学院的官网入口为 http://www.cbb.zjut.edu.cn 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "生物工程学院"
+    ],
+    "link": "http://www.cbb.zjut.edu.cn"
+  },
+  {
+    "category": "学院导航",
+    "title": "经济学院",
+    "text": "经济学院的官网入口为 http://www.cba.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "经济学院"
+    ],
+    "link": "http://www.cba.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "药学院",
+    "text": "药学院的官网入口为 http://www.zjutyxy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "药学院"
+    ],
+    "link": "http://www.zjutyxy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "绿色制药协同创新中心",
+    "text": "绿色制药协同创新中心的官网入口为 http://www.2011jh.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "绿色制药协同创新中心"
+    ],
+    "link": "http://www.2011jh.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "教育学院（职业技术教育学院）",
+    "text": "教育学院（职业技术教育学院）的官网入口为 http://www.et.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "教育学院"
+    ],
+    "link": "http://www.et.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "环境学院",
+    "text": "环境学院的官网入口为 http://www.env.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "环境学院"
+    ],
+    "link": "http://www.env.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "外国语学院",
+    "text": "外国语学院的官网入口为 http://www.fl.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "外国语学院"
+    ],
+    "link": "http://www.fl.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "材料科学与工程学院",
+    "text": "材料科学与工程学院的官网入口为 http://www.mse.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "材料科学与工程学院",
+      "材料学院"
+    ],
+    "link": "http://www.mse.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "人文学院",
+    "text": "人文学院的官网入口为 http://www.rwxy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "人文学院"
+    ],
+    "link": "http://www.rwxy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "食品科学与工程学院",
+    "text": "食品科学与工程学院的官网入口为 http://www.spxy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "食品科学与工程学院"
+    ],
+    "link": "http://www.spxy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "设计与建筑学院",
+    "text": "设计与建筑学院的官网入口为 http://www.design.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "设计与建筑学院",
+      "设计学院"
+    ],
+    "link": "http://www.design.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "机械工程学院",
+    "text": "机械工程学院的官网入口为 http://www.jdxy.zjut.edu.cn 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "机械工程学院",
+      "机械学院"
+    ],
+    "link": "http://www.jdxy.zjut.edu.cn"
+  },
+  {
+    "category": "学院导航",
+    "title": "法学院",
+    "text": "法学院的官网入口为 http://www.law.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "法学院"
+    ],
+    "link": "http://www.law.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "信息工程学院",
+    "text": "信息工程学院的官网入口为 http://ie.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "信息工程学院",
+      "信息学院"
+    ],
+    "link": "http://ie.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "公共管理学院",
+    "text": "公共管理学院的官网入口为 http://www.sppa.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "公共管理学院"
+    ],
+    "link": "http://www.sppa.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "计算机科学与技术学院（软件学院、人工智能学院）",
+    "text": "计算机科学与技术学院（软件学院、人工智能学院）的官网入口为 http://cs.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "计算机科学与技术学院",
+      "计院",
+      "计算机学院",
+      "软件学院",
+      "人工智能学院"
+    ],
+    "link": "http://cs.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "马克思主义学院",
+    "text": "马克思主义学院的官网入口为 http://www.mkszyxy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "马克思主义学院"
+    ],
+    "link": "http://www.mkszyxy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "土木工程学院",
+    "text": "土木工程学院的官网入口为 http://www.tmxy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "土木工程学院"
+    ],
+    "link": "http://www.tmxy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "国际学院",
+    "text": "国际学院的官网入口为 http://www.gjxy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "国际学院"
+    ],
+    "link": "http://www.gjxy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "能源与碳中和科教融合学院",
+    "text": "能源与碳中和科教融合学院的官网入口为 http://ecn.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "能源与碳中和科教融合学院",
+      "能源学院"
+    ],
+    "link": "http://ecn.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "健行学院",
+    "text": "健行学院的官网入口为 http://www.jxxy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "健行学院"
+    ],
+    "link": "http://www.jxxy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "地理信息学院（时空智能学院）",
+    "text": "地理信息学院（时空智能学院）的官网入口为 http://cgi.zjut.edu.cn 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "地理信息学院"
+    ],
+    "link": "http://cgi.zjut.edu.cn"
+  },
+  {
+    "category": "学院导航",
+    "title": "创业学院",
+    "text": "创业学院的官网入口为 http://www.cy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "创业学院"
+    ],
+    "link": "http://www.cy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "浙江工业大学埃克塞特联合学院",
+    "text": "浙江工业大学埃克塞特联合学院的官网入口为 https://zute.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "浙江工业大学埃克塞特联合学院"
+    ],
+    "link": "https://zute.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "继续教育学院",
+    "text": "继续教育学院的官网入口为 http://www.sce.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "继续教育学院"
+    ],
+    "link": "http://www.sce.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "物理与光电学院",
+    "text": "物理与光电学院的官网入口为 http://wlxy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "物理与光电学院",
+      "物光学院"
+    ],
+    "link": "http://wlxy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "体育军训部",
+    "text": "体育军训部的官网入口为 http://www.tjb.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "体育军训部"
+    ],
+    "link": "http://www.tjb.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "数学科学学院",
+    "text": "数学科学学院的官网入口为 http://sxkxxy.zjut.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "数学科学学院"
+    ],
+    "link": "http://sxkxxy.zjut.edu.cn/"
+  },
+  {
+    "category": "学院导航",
+    "title": "之江学院",
+    "text": "之江学院的官网入口为 https://www.zzjc.edu.cn/ 。可从学校“教学机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4485/list.htm",
+    "keys": [
+      "之江学院"
+    ],
+    "link": "https://www.zzjc.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "学校办公室",
+    "text": "学校办公室的官网入口为 http://www.office.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "学校办公室",
+      "校办"
+    ],
+    "link": "http://www.office.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "研究生院（学科建设处）",
+    "text": "研究生院（学科建设处）的官网入口为 http://www.gs.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "研究生院"
+    ],
+    "link": "http://www.gs.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "党委组织部",
+    "text": "党委组织部的官网入口为 http://www.zzb.zjut.edu.cn 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "党委组织部"
+    ],
+    "link": "http://www.zzb.zjut.edu.cn"
+  },
+  {
+    "category": "部门导航",
+    "title": "校机关党委",
+    "text": "校机关党委的官网入口为 http://www.jgdw.zjut.edu.cn 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "校机关党委"
+    ],
+    "link": "http://www.jgdw.zjut.edu.cn"
+  },
+  {
+    "category": "部门导航",
+    "title": "科学技术研究院",
+    "text": "科学技术研究院的官网入口为 http://www.kyy.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "科学技术研究院"
+    ],
+    "link": "http://www.kyy.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "党委宣传部",
+    "text": "党委宣传部的官网入口为 http://www.xcb.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "党委宣传部"
+    ],
+    "link": "http://www.xcb.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "社会科学研究院",
+    "text": "社会科学研究院的官网入口为 http://www.rwsk.zjut.edu.cn/Web/index.aspx 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "社会科学研究院"
+    ],
+    "link": "http://www.rwsk.zjut.edu.cn/Web/index.aspx"
+  },
+  {
+    "category": "部门导航",
+    "title": "学校纪委、驻校纪检监察组",
+    "text": "学校纪委、驻校纪检监察组的官网入口为 http://www.gdjjs.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "学校纪委、驻校纪检监察组"
+    ],
+    "link": "http://www.gdjjs.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "人事处（党委教师工作部）",
+    "text": "人事处（党委教师工作部）的官网入口为 http://www.rsc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "人事处"
+    ],
+    "link": "http://www.rsc.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "党委统战部",
+    "text": "党委统战部的官网入口为 http://www.tzb.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "党委统战部"
+    ],
+    "link": "http://www.tzb.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "人才工作办公室",
+    "text": "人才工作办公室的官网入口为 http://www.talent.zjut.edu.cn 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "人才工作办公室"
+    ],
+    "link": "http://www.talent.zjut.edu.cn"
+  },
+  {
+    "category": "部门导航",
+    "title": "党委学生工作部（学生处）",
+    "text": "党委学生工作部（学生处）的官网入口为 http://www.xgb.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "党委学生工作部",
+      "学生处",
+      "学工部"
+    ],
+    "link": "http://www.xgb.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "计划财务处（政府采购管理办公室）",
+    "text": "计划财务处（政府采购管理办公室）的官网入口为 http://www.jcc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "计划财务处",
+      "计财处",
+      "财务处"
+    ],
+    "link": "http://www.jcc.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "党委研究生工作部",
+    "text": "党委研究生工作部的官网入口为 http://www.ygb.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "党委研究生工作部"
+    ],
+    "link": "http://www.ygb.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "国际交流与合作处（港澳台事务办公室）",
+    "text": "国际交流与合作处（港澳台事务办公室）的官网入口为 http://www.wsc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "国际交流与合作处"
+    ],
+    "link": "http://www.wsc.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "党委安全保卫部",
+    "text": "党委安全保卫部的官网入口为 http://www.bwc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "党委安全保卫部",
+      "保卫处"
+    ],
+    "link": "http://www.bwc.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "合作发展处（校友联络办公室）",
+    "text": "合作发展处（校友联络办公室）的官网入口为 https://www.hzfzc.zjut.edu.cn 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "合作发展处"
+    ],
+    "link": "https://www.hzfzc.zjut.edu.cn"
+  },
+  {
+    "category": "部门导航",
+    "title": "团委",
+    "text": "团委的官网入口为 http://www.tw.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "团委"
+    ],
+    "link": "http://www.tw.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "实验室与资产管理处",
+    "text": "实验室与资产管理处的官网入口为 http://www.sbc.zjut.edu.cn 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "实验室与资产管理处"
+    ],
+    "link": "http://www.sbc.zjut.edu.cn"
+  },
+  {
+    "category": "部门导航",
+    "title": "工会 妇联",
+    "text": "工会 妇联的官网入口为 https://ghwx.zjut.edu.cn/zjutweb/#/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "工会",
+      "妇联"
+    ],
+    "link": "https://ghwx.zjut.edu.cn/zjutweb/#/"
+  },
+  {
+    "category": "部门导航",
+    "title": "审计处",
+    "text": "审计处的官网入口为 http://www.sjc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "审计处"
+    ],
+    "link": "http://www.sjc.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "莫干山校区管委会",
+    "text": "莫干山校区管委会的官网入口为 http://www.mgsxqgwh.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "莫干山校区管委会"
+    ],
+    "link": "http://www.mgsxqgwh.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "校园建设处",
+    "text": "校园建设处的官网入口为 http://www.xyjsc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "校园建设处"
+    ],
+    "link": "http://www.xyjsc.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "发展规划处（省部共建办公室）",
+    "text": "发展规划处（省部共建办公室）的官网入口为 http://www.fgc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "发展规划处"
+    ],
+    "link": "http://www.fgc.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "公共事务管理处",
+    "text": "公共事务管理处的官网入口为 http://www.ggc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "公共事务管理处"
+    ],
+    "link": "http://www.ggc.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "教务处",
+    "text": "教务处的官网入口为 http://www.jwc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "教务处"
+    ],
+    "link": "http://www.jwc.zjut.edu.cn/"
+  },
+  {
+    "category": "部门导航",
+    "title": "离退休工作处（离退休党委）",
+    "text": "离退休工作处（离退休党委）的官网入口为 http://www.ltxc.zjut.edu.cn/ 。可从学校“党政管理机构”目录核对。",
+    "url": "https://www.zjut.edu.cn/4484/list.htm",
+    "keys": [
+      "离退休工作处"
+    ],
+    "link": "http://www.ltxc.zjut.edu.cn/"
+  },
+  {
+    "category": "学术资源",
+    "title": "中国知网CNKI",
+    "text": "图书馆把“中国知网CNKI”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2022/0609/c5739a180964/page.htm",
+    "keys": [
+      "中国知网",
+      "CNKI",
+      "知网"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "维普中文科技期刊",
+    "text": "图书馆把“维普中文科技期刊”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5739a176455/page.htm",
+    "keys": [
+      "维普中文科技期刊",
+      "维普"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "读秀学术搜索",
+    "text": "图书馆把“读秀学术搜索”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0914/c5739a176440/page.htm",
+    "keys": [
+      "读秀学术搜索",
+      "读秀"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "北大法宝",
+    "text": "图书馆把“北大法宝”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5739a176446/page.htm",
+    "keys": [
+      "北大法宝",
+      "法宝"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "超星汇雅数字图书馆",
+    "text": "图书馆把“超星汇雅数字图书馆”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0914/c5739a176442/page.htm",
+    "keys": [
+      "超星汇雅数字图书馆",
+      "超星"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "产业科技创新服务平台（万方）",
+    "text": "图书馆把“产业科技创新服务平台（万方）”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2026/0105/c5739a326995/page.htm",
+    "keys": [
+      "产业科技创新服务平台",
+      "万方",
+      "万方"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "“壹专利”全球专利检索分析",
+    "text": "图书馆把““壹专利”全球专利检索分析”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2023/0525/c5739a221894/page.htm",
+    "keys": [
+      "壹专利",
+      "全球专利检索分析",
+      "专利"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "中国基本古籍库",
+    "text": "图书馆把“中国基本古籍库”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5739a176437/page.htm",
+    "keys": [
+      "中国基本古籍库"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "畅想之星电子书（人天电子书）",
+    "text": "图书馆把“畅想之星电子书（人天电子书）”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5739a176443/page.htm",
+    "keys": [
+      "畅想之星电子书",
+      "人天电子书",
+      "电子书"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "可知电子书",
+    "text": "图书馆把“可知电子书”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2023/1129/c5739a247759/page.htm",
+    "keys": [
+      "可知电子书",
+      "电子书"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "全球产业科技情报分析系统（PatNavi）",
+    "text": "图书馆把“全球产业科技情报分析系统（PatNavi）”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2025/1022/c5739a321566/page.htm",
+    "keys": [
+      "全球产业科技情报分析系统",
+      "PatNavi"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "中国共产党思想理论资源数据库",
+    "text": "图书馆把“中国共产党思想理论资源数据库”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2023/0313/c5739a217898/page.htm",
+    "keys": [
+      "中国共产党思想理论资源数据库"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "泛研网（科研院订购）",
+    "text": "图书馆把“泛研网（科研院订购）”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2022/0302/c5739a176507/page.htm",
+    "keys": [
+      "泛研网",
+      "科研院订购"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "超星期刊",
+    "text": "图书馆把“超星期刊”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0914/c5739a176450/page.htm",
+    "keys": [
+      "超星期刊",
+      "超星"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "EPS全球统计数据/分析平台",
+    "text": "图书馆把“EPS全球统计数据/分析平台”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5739a176448/page.htm",
+    "keys": [
+      "EPS",
+      "全球统计数据",
+      "分析平台",
+      "统计数据"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "大为innojoy专利数据库（法学院订购）",
+    "text": "图书馆把“大为innojoy专利数据库（法学院订购）”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0526/c5739a176441/page.htm",
+    "keys": [
+      "大为",
+      "innojoy",
+      "专利数据库",
+      "法学院订购",
+      "专利"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "全球案例发现系统（与管理学院共建）",
+    "text": "图书馆把“全球案例发现系统（与管理学院共建）”列在中文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5739a176439/page.htm",
+    "keys": [
+      "全球案例发现系统",
+      "与管理学院共建"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "Elsevier ScienceDirect期刊",
+    "text": "图书馆把“Elsevier ScienceDirect期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176541/page.htm",
+    "keys": [
+      "Elsevier",
+      "ScienceDirect"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "Science期刊",
+    "text": "图书馆把“Science期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/1231/c5740a176542/page.htm",
+    "keys": [
+      "science期刊"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "Nature期刊",
+    "text": "图书馆把“Nature期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2022/0107/c5740a176546/page.htm",
+    "keys": [
+      "Nature"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "ACS(美国化学会)期刊",
+    "text": "图书馆把“ACS(美国化学会)期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176535/page.htm",
+    "keys": [
+      "ACS",
+      "美国化学会"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "爱学术（iresearch）电子书",
+    "text": "图书馆把“爱学术（iresearch）电子书”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2023/0627/c5740a232769/page.htm",
+    "keys": [
+      "爱学术",
+      "iresearch",
+      "电子书",
+      "电子书"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "Springer期刊/电子书",
+    "text": "图书馆把“Springer期刊/电子书”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176540/page.htm",
+    "keys": [
+      "Springer",
+      "电子书",
+      "电子书"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "SAGE期刊",
+    "text": "图书馆把“SAGE期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176539/page.htm",
+    "keys": [
+      "SAGE"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "Wiley期刊",
+    "text": "图书馆把“Wiley期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0616/c5740a176538/page.htm",
+    "keys": [
+      "Wiley"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "IEEE/IET Electronic Library(IEL)",
+    "text": "图书馆把“IEEE/IET Electronic Library(IEL)”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0604/c5740a176523/page.htm",
+    "keys": [
+      "IEEE",
+      "IET",
+      "Electronic",
+      "Library",
+      "IEL"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "PQDT（ProQuest博硕士论文全文数据库）",
+    "text": "图书馆把“PQDT（ProQuest博硕士论文全文数据库）”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176518/page.htm",
+    "keys": [
+      "PQDT",
+      "ProQuest",
+      "博硕士论文全文数据库",
+      "博硕士论文"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "RSC(英国皇家化学学会)期刊",
+    "text": "图书馆把“RSC(英国皇家化学学会)期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176461/page.htm",
+    "keys": [
+      "RSC",
+      "英国皇家化学学会"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "土木专业电子期刊专辑",
+    "text": "图书馆把“土木专业电子期刊专辑”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176537/page.htm",
+    "keys": [
+      "土木专业电子期刊专辑"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "ACM(美国计算机学会)期刊",
+    "text": "图书馆把“ACM(美国计算机学会)期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176536/page.htm",
+    "keys": [
+      "ACM",
+      "美国计算机学会"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "ASCE(美国土木工程师学会)期刊会议录",
+    "text": "图书馆把“ASCE(美国土木工程师学会)期刊会议录”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176534/page.htm",
+    "keys": [
+      "ASCE",
+      "美国土木工程师学会",
+      "期刊会议录"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "ASME(美国机械工程师学会)期刊",
+    "text": "图书馆把“ASME(美国机械工程师学会)期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176533/page.htm",
+    "keys": [
+      "ASME",
+      "美国机械工程师学会"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "BKS(Book Knowledge Search)博图外文电子图书",
+    "text": "图书馆把“BKS(Book Knowledge Search)博图外文电子图书”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176532/page.htm",
+    "keys": [
+      "BKS",
+      "Book",
+      "Knowledge",
+      "Search",
+      "博图外文电子图书"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "CUP(剑桥大学出版社)期刊",
+    "text": "图书馆把“CUP(剑桥大学出版社)期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176531/page.htm",
+    "keys": [
+      "CUP",
+      "剑桥大学出版社"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "EBSCO-ASP/BSP",
+    "text": "图书馆把“EBSCO-ASP/BSP”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176530/page.htm",
+    "keys": [
+      "EBSCO",
+      "ASP",
+      "BSP"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "EBSCO-EBOOK（原NetLibrary）电子图书数据库",
+    "text": "图书馆把“EBSCO-EBOOK（原NetLibrary）电子图书数据库”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176528/page.htm",
+    "keys": [
+      "EBSCO",
+      "EBOOK",
+      "NetLibrary",
+      "电子图书数据库"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "Emerald 爱墨瑞得全文数据库",
+    "text": "图书馆把“Emerald 爱墨瑞得全文数据库”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176527/page.htm",
+    "keys": [
+      "Emerald",
+      "爱墨瑞得全文数据库"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "HeinOnline法律全文库",
+    "text": "图书馆把“HeinOnline法律全文库”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0510/c5740a176526/page.htm",
+    "keys": [
+      "HeinOnline",
+      "法律全文库"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "HIE HANDBOOKS IN ECONOMICS（经济学手册）",
+    "text": "图书馆把“HIE HANDBOOKS IN ECONOMICS（经济学手册）”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0520/c5740a176525/page.htm",
+    "keys": [
+      "HIE",
+      "HANDBOOKS",
+      "ECONOMICS",
+      "经济学手册"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "MIE Methods in Enzymology（酶学方法）",
+    "text": "图书馆把“MIE Methods in Enzymology（酶学方法）”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176524/page.htm",
+    "keys": [
+      "MIE",
+      "Methods",
+      "Enzymology",
+      "酶学方法"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "IOP(英国物理学会)期刊",
+    "text": "图书馆把“IOP(英国物理学会)期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176522/page.htm",
+    "keys": [
+      "IOP",
+      "英国物理学会"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "OUP(牛津大学出版社)期刊",
+    "text": "图书馆把“OUP(牛津大学出版社)期刊”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5740a176519/page.htm",
+    "keys": [
+      "OUP",
+      "牛津大学出版社"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "【NSTL】--国家科技图书文献中心购买的电子资源",
+    "text": "图书馆把“【NSTL】--国家科技图书文献中心购买的电子资源”列在外文全文数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0619/c5740a176457/page.htm",
+    "keys": [
+      "NSTL",
+      "国家科技图书文献中心购买的电子资源"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "Web of Science核心合集",
+    "text": "图书馆把“Web of Science核心合集”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0331/c5741a176521/page.htm",
+    "keys": [
+      "Web",
+      "核心合集"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "CAS Scifinder（化学文摘）",
+    "text": "图书馆把“CAS Scifinder（化学文摘）”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2023/1215/c5741a252202/page.htm",
+    "keys": [
+      "CAS",
+      "Scifinder",
+      "化学文摘"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "EI/EV 工程索引",
+    "text": "图书馆把“EI/EV 工程索引”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5741a176515/page.htm",
+    "keys": [
+      "EI",
+      "EV",
+      "工程索引",
+      "工程索引"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "SCI (科学引文索引,Science Citation Index Expanded)",
+    "text": "图书馆把“SCI (科学引文索引,Science Citation Index Expanded)”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5741a176474/page.htm",
+    "keys": [
+      "SCI",
+      "科学引文索引",
+      "Citation",
+      "Expanded",
+      "科学引文"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "Scopus文摘",
+    "text": "图书馆把“Scopus文摘”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5741a176517/page.htm",
+    "keys": [
+      "Scopus",
+      "文摘"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "中国科学引文数据库(CSCD)[Web of Science平台]",
+    "text": "图书馆把“中国科学引文数据库(CSCD)[Web of Science平台]”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0623/c5741a176502/page.htm",
+    "keys": [
+      "中国科学引文数据库",
+      "CSCD",
+      "Web",
+      "平台",
+      "科学引文"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "BIOSIS Citation Index(生命科学引文索引)",
+    "text": "图书馆把“BIOSIS Citation Index(生命科学引文索引)”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5741a176513/page.htm",
+    "keys": [
+      "BIOSIS",
+      "Citation",
+      "生命科学引文索引",
+      "科学引文"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "CCR/IC(化学信息事实型数据库)[Web of Science平台]",
+    "text": "图书馆把“CCR/IC(化学信息事实型数据库)[Web of Science平台]”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5741a176512/page.htm",
+    "keys": [
+      "CCR",
+      "IC",
+      "化学信息事实型数据库",
+      "Web",
+      "平台"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "CPCI(国际会议录引文索引)",
+    "text": "图书馆把“CPCI(国际会议录引文索引)”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5741a176511/page.htm",
+    "keys": [
+      "CPCI",
+      "国际会议录引文索引"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "中文社会科学引文索引(CSSCI)",
+    "text": "图书馆把“中文社会科学引文索引(CSSCI)”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2022/0301/c5741a176497/page.htm",
+    "keys": [
+      "中文社会科学引文索引",
+      "CSSCI",
+      "科学引文"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "Derwent Innovations Index(德温特专利索引DII)",
+    "text": "图书馆把“Derwent Innovations Index(德温特专利索引DII)”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5741a176496/page.htm",
+    "keys": [
+      "Derwent",
+      "Innovations",
+      "德温特专利索引",
+      "DII",
+      "专利"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "ESI(基本科学指标数据库)",
+    "text": "图书馆把“ESI(基本科学指标数据库)”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5741a176487/page.htm",
+    "keys": [
+      "ESI",
+      "基本科学指标数据库"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "InCites参考分析工具",
+    "text": "图书馆把“InCites参考分析工具”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5741a176482/page.htm",
+    "keys": [
+      "InCites",
+      "参考分析工具"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "INSPEC 科学文摘[Web of Science平台]",
+    "text": "图书馆把“INSPEC 科学文摘[Web of Science平台]”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5741a176478/page.htm",
+    "keys": [
+      "INSPEC",
+      "科学文摘",
+      "Web",
+      "平台"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "JCR (期刊引用报告数据库,Journal Citation Reports)",
+    "text": "图书馆把“JCR (期刊引用报告数据库,Journal Citation Reports)”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5741a176476/page.htm",
+    "keys": [
+      "JCR",
+      "期刊引用报告数据库",
+      "Journal",
+      "Citation",
+      "Reports"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "SSCI (社会科学引文索引,Social Science Citation Index)",
+    "text": "图书馆把“SSCI (社会科学引文索引,Social Science Citation Index)”列在文摘索引数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5741a176473/page.htm",
+    "keys": [
+      "SSCI",
+      "社会科学引文索引",
+      "Social",
+      "Citation",
+      "科学引文"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "皮影数字博物馆",
+    "text": "图书馆把“皮影数字博物馆”列在多媒体数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5742a176464/page.htm",
+    "keys": [
+      "皮影数字博物馆"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "新东方多媒体学习库",
+    "text": "图书馆把“新东方多媒体学习库”列在多媒体数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2022/0516/c5742a178843/page.htm",
+    "keys": [
+      "新东方多媒体学习库",
+      "新东方"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "公元集成教学图片数据库",
+    "text": "图书馆把“公元集成教学图片数据库”列在多媒体数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2021/0120/c5742a176460/page.htm",
+    "keys": [
+      "公元集成教学图片数据库"
+    ]
+  },
+  {
+    "category": "学术资源",
+    "title": "随书光盘",
+    "text": "图书馆把“随书光盘”列在多媒体数据库目录。点击来源查看访问入口和使用说明，实际权限以学校授权为准。",
+    "url": "https://www.lib.zjut.edu.cn/2020/0628/c5742a176462/page.htm",
+    "keys": [
+      "随书光盘",
+      "随书光盘"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "朝晖→屏峰班车",
+    "text": "朝晖→屏峰（2026.09.19–2027.01.22）工作日从朝晖体育馆北发车，06:40、07:20走新一号线，12:20、20:30直达语林楼，17:20走六号线到翰墨香林苑。该方向未列周末班次。 以预约系统临时调整为准。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "新一号线"
+    ],
+    "route": [
+      "朝晖",
+      "屏峰"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "屏峰→朝晖班车",
+    "text": "屏峰→朝晖（2026.09.19–2027.01.22）工作日06:40由翰墨香林苑发车。语林楼发车为12:20、16:30、17:30、20:30，均至朝晖体育馆北。16:30和17:30两班提前10分钟从1-A区块始发。未列周末班次。 以预约系统临时调整为准。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "三号线"
+    ],
+    "route": [
+      "屏峰",
+      "朝晖"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "朝晖→莫干山班车",
+    "text": "朝晖→莫干山（2026.09.19–2027.01.22）朝晖体育馆北到校车1号站。工作日06:50、07:20、08:20、12:00、16:00、17:30、19:00、20:30。周末及法定节假日07:50、12:00、17:30、20:20、21:30。 以预约系统临时调整为准。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "新七号线"
+    ],
+    "route": [
+      "朝晖",
+      "莫干山"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "莫干山→朝晖班车",
+    "text": "莫干山→朝晖（2026.09.19–2027.01.22）校车1号站到朝晖体育馆北。工作日06:50、08:00、10:00、12:25、15:30、16:30、17:30、20:30、21:30。周末及法定节假日07:00、09:00、12:25、17:00、20:30。 以预约系统临时调整为准。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "七号线"
+    ],
+    "route": [
+      "莫干山",
+      "朝晖"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "屏峰→莫干山班车",
+    "text": "屏峰→莫干山（2026.09.19–2027.01.22）语林楼至校车1号站，工作日07:20、11:50、16:30、17:30、20:30，另有06:40从翰墨香林苑和金月巷发车。周末07:30、12:00、17:00、21:00。法定节假日07:30、17:00。 以预约系统临时调整为准。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "九号线"
+    ],
+    "route": [
+      "屏峰",
+      "莫干山"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "莫干山→屏峰班车",
+    "text": "莫干山→屏峰（2026.09.19–2027.01.22）校车1号站到语林楼，工作日06:30、08:00、11:50、17:30、21:30，另有16:30到翰墨香林苑或金月巷。周末08:00、12:00、17:00、21:30。法定节假日08:00、17:00。 以预约系统临时调整为准。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "十号线"
+    ],
+    "route": [
+      "莫干山",
+      "屏峰"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "班车预约和验票",
+    "text": "2026秋学期｜学生可在发车前24小时至16分钟前预约，教职工可提前7天，截止同为发车前16分钟。上车刷校园卡或乘车二维码。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "班车预约",
+      "预约班车",
+      "预约校车",
+      "校车预约",
+      "提前多久",
+      "乘车码",
+      "验票"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "班车费用与乘车券",
+    "text": "2026秋学期｜教学计划内的跨校上课可凭审核发放的电子乘车券预约。非教学计划的朝晖与屏峰之间学生自费预扣4元一趟，完成退票后退费，违约不退。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "车费",
+      "多少钱",
+      "乘车券",
+      "退票",
+      "班车费用",
+      "收费"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "班车违约处理",
+    "text": "2026秋学期｜预约未乘车等算违约。自然月内第3次起冻结30天，通常第31天自动恢复。也可通过院系审核提交说明申请恢复，年度解禁次数有限。咨询88320881。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "违约",
+      "冻结",
+      "爽约",
+      "解禁",
+      "班车电话"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "莫干山站点",
+    "text": "2026秋学期｜1号站在体育馆西南，2号站在化工学院6号楼西北，3、4号站分列公寓10号楼北和2号楼北，5号站在朝晖路运动场东，6号站在乌溪江路三创路口。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "几号站",
+      "站点",
+      "1号站",
+      "一号站"
+    ]
+  },
+  {
+    "category": "学校概况",
+    "title": "校历与查号台",
+    "text": "学校办公室于2026年6月18日发布2026–2027学年校历，点击来源看原表。学校查号台为0571-88320114。",
+    "url": "https://www.zjut.edu.cn/2026/0618/c4520a334978/page.htm",
+    "keys": [
+      "校历",
+      "查号台",
+      "放假",
+      "开学日期"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "大一校区安排",
+    "text": "2024级指南（仅供该届参考）2026年答考生问中，建筑学、城乡规划、播音与主持艺术的新生在屏峰，其他专业大一在朝晖。其他年级请按本届安排确认。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2570",
+    "keys": [
+      "大一",
+      "新生校区",
+      "新生在哪",
+      "新生分配"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "转专业和辅修",
+    "text": "2024级指南（仅供该届参考）2026年招生答疑说明，普通学生可按规定在第2、3、4学期申请转专业，也可参加健行学院校内二次选拔。各专业均开放辅修，具体条件看当期通知。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2570",
+    "keys": [
+      "转专业",
+      "换专业",
+      "辅修",
+      "二次选拔"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "本科招生人数",
+    "text": "2024级指南（仅供该届参考）2026年本科计划5458人，浙江省内计划3396人，其中三位一体500人。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2570",
+    "keys": [
+      "招多少",
+      "招生人数",
+      "计划人数",
+      "三位一体"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "人工智能专业",
+    "text": "2024级指南（仅供该届参考）人工智能专业于2026年首次招生，全国计划50人。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2570",
+    "keys": [
+      "人工智能专业",
+      "新专业"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "埃克塞特联合学院培养",
+    "text": "2024级指南（仅供该届参考）2026年介绍的合作专业为数据科学与大数据技术、数字媒体技术、能源与环境系统工程。4+0模式，四年在浙工大，双学位需满足双方条件。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2570",
+    "keys": [
+      "埃克塞特",
+      "4+0",
+      "双学位"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "本科学费",
+    "text": "2024级指南（仅供该届参考）2026年工科一般为每学年6000元，建筑学、城乡规划、土木类、工业设计和智能建造6900元。艺术类10350元。健行实验班首年6000元，之后按确认专业。中外合作另计，其他专业5300元。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2553",
+    "keys": [
+      "学费",
+      "收费标准"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "中外合作学费",
+    "text": "2024级指南（仅供该届参考）按2026年章程，软件工程中外合作每学年28800元，土木工程中外合作28000元，埃克塞特联合学院按主管部门核定标准。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2553",
+    "keys": [
+      "中外合作",
+      "合作办学"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "住宿费",
+    "text": "2024级指南（仅供该届参考）2026年本科招生章程规定住宿费每人每学年不超过1600元。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2553",
+    "keys": [
+      "住宿费",
+      "宿舍费",
+      "住宿多少钱"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "奖助与困难资助",
+    "text": "2024级指南（仅供该届参考）2026年章程列有奖助学金、助学贷款、校内无息借款、勤工助学、困难补助和学费减免。经济困难新生可关注绿色通道与精弘关爱助学金。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2553",
+    "keys": [
+      "助学金",
+      "奖学金",
+      "绿色通道",
+      "困难补助",
+      "资助",
+      "助学贷款",
+      "勤工"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "分专业招生计划",
+    "text": "2024级指南（仅供该届参考）2026年计划按浙江普通提前、浙江普通、浙江艺术、省外分省分专业四张表发布。打开来源选择对应PDF。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=2569",
+    "keys": [
+      "分省",
+      "招生计划",
+      "各省名额"
+    ]
+  },
+  {
+    "category": "网络与邮箱",
+    "title": "零信任VPN激活",
+    "text": "已有校内VPN权限的用户无需再次开通。新用户可在网上办事大厅搜索校园网账号开通激活流程。",
+    "url": "https://nic.zjut.edu.cn/2026/1211/c8646a355678/page.htm",
+    "keys": [
+      "vpn",
+      "校外访问",
+      "校外上网",
+      "零信任"
+    ]
+  },
+  {
+    "category": "网络与邮箱",
+    "title": "VPN连接异常",
+    "text": "先用客户端的诊断修复功能，核对服务地址 https://vpn.zjut.edu.cn 。若提示代理错误，检查浏览器代理或其他加速工具是否冲突。",
+    "url": "https://nic.zjut.edu.cn/2026/1211/c8646a355678/page.htm",
+    "keys": [
+      "vpn连不上",
+      "vpn故障",
+      "代理错误",
+      "vpn地址"
+    ]
+  },
+  {
+    "category": "网络与邮箱",
+    "title": "VPN设备支持",
+    "text": "零信任客户端支持Windows、macOS、Linux、国产操作系统及iOS、Android、HarmonyOS。新终端首次登录可能要求额外认证。",
+    "url": "https://nic.zjut.edu.cn/2026/1211/c8646a355678/page.htm",
+    "keys": [
+      "vpn支持",
+      "新终端",
+      "vpn客户端"
+    ]
+  },
+  {
+    "category": "网络与邮箱",
+    "title": "信息技术中心",
+    "text": "办公地点在朝晖校区子良楼C424，联系邮箱web@zjut.edu.cn，微信公众号ZJUT_NIC。",
+    "url": "https://nic.zjut.edu.cn/",
+    "keys": [
+      "信息技术中心",
+      "网信中心"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "按索书号找书",
+    "text": "先按索书号首字母确定学科类别，同一类别再逐位比较后续数字。",
+    "url": "https://www.lib.zjut.edu.cn/4104/list.htm",
+    "keys": [
+      "索书号",
+      "找书"
+    ]
+  },
+  {
+    "category": "教务学习",
+    "title": "选课入口",
+    "text": "2024级指南（仅供该届参考）登录正方教务系统 www.gdjw.zjut.edu.cn ，结合专业培养方案选课，注意系统开放期限。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=19",
+    "keys": [
+      "选课",
+      "教务系统",
+      "正方"
+    ]
+  },
+  {
+    "category": "教务学习",
+    "title": "新生第一学期选课",
+    "text": "2024级指南（仅供该届参考）体育课与通识选修课在开学初安排选课，其他课程按照系统推荐课表进行。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=19",
+    "keys": [
+      "新生选课",
+      "体育课",
+      "通识选修"
+    ]
+  },
+  {
+    "category": "教务学习",
+    "title": "选课后课表不显示",
+    "text": "2024级指南（仅供该届参考）首轮结束时可能还在处理。退补选后人数不足15人的教学班可能取消，其他异常请问学院或教务处。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=19",
+    "keys": [
+      "课表不显示",
+      "课表没有",
+      "课表上没有",
+      "选课人数"
+    ]
+  },
+  {
+    "category": "教务学习",
+    "title": "代选课程",
+    "text": "2024级指南（仅供该届参考）指南明确不可以由同学代选课，系统关闭后难以修改错选或漏选的课程。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=19",
+    "keys": [
+      "代选",
+      "帮我选课"
+    ]
+  },
+  {
+    "category": "教务学习",
+    "title": "教务事项入口",
+    "text": "2024级指南（仅供该届参考）正方教务系统可查成绩、课表和培养方案，并办理学籍异动、免听以及学生证补办等申请。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=6",
+    "keys": [
+      "成绩查询",
+      "查成绩",
+      "查课表",
+      "培养方案",
+      "学籍异动",
+      "学生证",
+      "免听"
+    ]
+  },
+  {
+    "category": "教务学习",
+    "title": "缓考申请",
+    "text": "2024级指南（仅供该届参考）考试时间冲突时可申请一门课缓考。在正方提交，需经学院批准。期末缓考按正常考试记分。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=28",
+    "keys": [
+      "缓考",
+      "考试冲突",
+      "考试时间冲突"
+    ]
+  },
+  {
+    "category": "教务学习",
+    "title": "选修课不及格",
+    "text": "2024级指南（仅供该届参考）若该类选修总学分已满足要求，指南说明该选修课不及格可不重学。请先核对本专业培养方案。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=28",
+    "keys": [
+      "选修课挂科",
+      "选修课不及格"
+    ]
+  },
+  {
+    "category": "教务学习",
+    "title": "免修申请",
+    "text": "2024级指南（仅供该届参考）通过正方教务系统提交申请及证明。体育、大学军事、形势与政策及实践环节等不能免修，免修考试由开课学院组织。",
+    "url": "https://www.jwc.zjut.edu.cn/_upload/article/files/1d/35/995e874f44fb956b7d244cae1e7b/be05668a-5e47-41cd-8491-20d2a7a8b0d7.pdf#page=12",
+    "keys": [
+      "免修"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "查询还书日期",
+    "text": "图书馆主页的读者信息查询可查看借阅时间、数量和应还日期。也可到借阅窗口核对。",
+    "url": "https://www.lib.zjut.edu.cn/4127/list.htm",
+    "keys": [
+      "到期日",
+      "什么时候还",
+      "借阅记录",
+      "还书期限",
+      "还书日期"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "图书污损",
+    "text": "借出前检查是否有污损，发现无法擦除且未做标记的痕迹，请现场联系工作人员加盖污损章。",
+    "url": "https://www.lib.zjut.edu.cn/4127/list.htm",
+    "keys": [
+      "污损",
+      "涂写",
+      "破损"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "寒暑假到期",
+    "text": "假期内到期的书通常可在开学后10日内归还，超过规定日期可能连假期一起计费，先核对当期通知。",
+    "url": "https://www.lib.zjut.edu.cn/4127/list.htm",
+    "keys": [
+      "假期到期",
+      "寒假还书",
+      "暑假还书",
+      "假期还书"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "预约借书",
+    "text": "馆方问答列明教师及研究生可在公共查询中预约图书，需要开通短信提示，预约书归还后保留3天。",
+    "url": "https://www.lib.zjut.edu.cn/4127/list.htm",
+    "keys": [
+      "预约借书",
+      "预约图书",
+      "预约该书"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "续借天数",
+    "text": "从办理续借当天起算，教师90天，其他读者40天。",
+    "url": "https://www.lib.zjut.edu.cn/4127/list.htm",
+    "keys": [
+      "续借",
+      "延长几天"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "还后立即再借",
+    "text": "本人归还后立即重借按续借一次处理，别人刚还的书由你借出则不算续借。",
+    "url": "https://www.lib.zjut.edu.cn/4127/list.htm",
+    "keys": [
+      "马上再借",
+      "重新借",
+      "还了再借",
+      "重借"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "遗失图书赔偿",
+    "text": "尽快到借阅厅办理遗失赔偿，逾期仍会计费。可按规定赔款，或购买同版本同ISBN新书并缴纳加工费。",
+    "url": "https://www.lib.zjut.edu.cn/4127/list.htm",
+    "keys": [
+      "赔书",
+      "丢书",
+      "书丢",
+      "遗失图书",
+      "图书遗失",
+      "书弄丢"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "书遗忘在馆内",
+    "text": "可先按索书号、条码号查找是否被放回书架，并核对借阅账户。仍找不到时联系借阅厅。",
+    "url": "https://www.lib.zjut.edu.cn/4127/list.htm",
+    "keys": [
+      "书忘在",
+      "忘记带走",
+      "遗忘在"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "纸质期刊检索",
+    "text": "在馆藏目录OPAC按刊名检索，再按索刊号到对应的期刊阅览室查找。",
+    "url": "https://www.lib.zjut.edu.cn/4126/list.htm",
+    "keys": [
+      "索刊号",
+      "查期刊",
+      "期刊检索",
+      "馆藏期刊"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "期刊外借",
+    "text": "期刊一般限在收藏点阅读，可按规定少量复制。凭校园卡进阅览室，一次取一册，阅后归架。",
+    "url": "https://www.lib.zjut.edu.cn/4126/list.htm",
+    "keys": [
+      "期刊能借",
+      "期刊外借",
+      "期刊可以借",
+      "杂志能借"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "复印期刊论文",
+    "text": "在阅览室登记并按要求留有效证件，到馆内复印室复印，半天内及时归还原刊。",
+    "url": "https://www.lib.zjut.edu.cn/4126/list.htm",
+    "keys": [
+      "期刊复印",
+      "复印期刊",
+      "论文复印"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "找不到文献全文",
+    "text": "先通过联合目录确认其他机构的馆藏情况，再联系图书馆信息咨询部申请文献传递。",
+    "url": "https://www.lib.zjut.edu.cn/4124/list.htm",
+    "keys": [
+      "文献传递",
+      "找不到全文",
+      "文献全文",
+      "馆际"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "文献检索培训",
+    "text": "图书馆首页“读者服务”下的“培训讲座”发布培训安排，也可留意公众号和馆内布告。",
+    "url": "https://www.lib.zjut.edu.cn/4120/list.htm",
+    "keys": [
+      "培训讲座",
+      "检索培训",
+      "图书馆培训",
+      "论文写作"
+    ]
+  },
+  {
+    "category": "图书馆",
+    "title": "图书荐购和新书提醒",
+    "text": "图书馆提供荐购、短信提醒和RSS新书订阅等读者服务。",
+    "url": "https://www.lib.zjut.edu.cn/4119/list.htm",
+    "keys": [
+      "荐购",
+      "新书订阅",
+      "短信提醒"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "本科招生咨询",
+    "text": "招生办电话0571-88320032，传真0571-88320501，联系邮箱zsb@zjut.edu.cn。",
+    "url": "https://zs.zjut.edu.cn/html/n2553.html",
+    "keys": [
+      "招生办",
+      "招生电话",
+      "招生咨询",
+      "招办"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "外语公共课",
+    "text": "2026年本科章程列明学校外语公共课为英语。",
+    "url": "https://zs.zjut.edu.cn/html/n2553.html",
+    "keys": [
+      "外语公共课",
+      "外语语种",
+      "英语公共课"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "浙江报考代码",
+    "text": "2026年浙江省普通类招生专业院校代码0003，三位一体单列代码0203，其他类型须核对相应招生项目。",
+    "url": "https://zs.zjut.edu.cn/html/n2570.html",
+    "keys": [
+      "院校代码",
+      "浙江代码",
+      "报考代码"
+    ]
+  },
+  {
+    "category": "招生与培养",
+    "title": "三位一体计分",
+    "text": "2026年进档后，综合成绩中折算学考占20%，综合素质测试占20%，高考总分按百分制折算后占60%。",
+    "url": "https://zs.zjut.edu.cn/html/n2570.html",
+    "keys": [
+      "三位一体",
+      "综合成绩",
+      "综合分"
+    ]
+  },
+  {
+    "category": "网络与邮箱",
+    "title": "VPN客户端下载",
+    "text": "电脑访问 https://vpn.zjut.edu.cn 的下载客户端页面，手机在应用商店搜索aTrust。",
+    "url": "https://nic.zjut.edu.cn/2026/1211/c8646a355678/page.htm",
+    "keys": [
+      "vpn下载",
+      "下载vpn",
+      "atrust"
+    ]
+  },
+  {
+    "category": "网络与邮箱",
+    "title": "VPN退出",
+    "text": "电脑客户端左下角菜单可注销登录或退出，手机端在“我的”页面退出登录。",
+    "url": "https://nic.zjut.edu.cn/2026/1211/c8646a355678/page.htm",
+    "keys": [
+      "退出vpn",
+      "vpn退出",
+      "注销vpn"
+    ]
+  },
+  {
+    "category": "网络与邮箱",
+    "title": "浏览器找不到VPN客户端",
+    "text": "若提示未检测到客户端，可先检查aTrustAgent进程和aTrustService服务是否运行。",
+    "url": "https://nic.zjut.edu.cn/2026/1211/c8646a355678/page.htm",
+    "keys": [
+      "未检测到客户端",
+      "找不到客户端"
+    ]
+  },
+  {
+    "category": "校区交通",
+    "title": "班车节假日规则",
+    "text": "2026年秋季班车表说明，法定节假日安排含调休。如与周末重合，按法定节假日安排，另有通知时按最新公告。",
+    "url": "https://www.zjut.edu.cn/2026/0914/c4655a345318/page.htm",
+    "keys": [
+      "班车调休",
+      "节假日班车",
+      "调休班车"
+    ]
+  },
+  {
+    "category": "学校概况",
+    "title": "校园面积",
+    "text": "学校主页列出的三个校区合计占地3334亩。",
+    "url": "https://www.zjut.edu.cn/",
+    "keys": [
+      "占地",
+      "面积",
+      "多大"
+    ]
+  },
+  {
+    "category": "学校概况",
+    "title": "公共教室",
+    "text": "学校主页概况统计为669间公共教室，共44709个座位。此数字不代表实时空座。",
+    "url": "https://www.zjut.edu.cn/",
+    "keys": [
+      "公共教室",
+      "教室数量",
+      "教室总数"
+    ]
+  },
+  {
+    "category": "学校概况",
+    "title": "学生社团",
+    "text": "学校首页统计的在册学生社团共111家。",
+    "url": "https://www.zjut.edu.cn/",
+    "keys": [
+      "社团"
+    ]
+  },
+  {
+    "category": "学校概况",
+    "title": "图书馆馆藏总量",
+    "text": "校方主页给出的藏书总量为347.14万册（件）。",
+    "url": "https://www.zjut.edu.cn/",
+    "keys": [
+      "图书馆藏",
+      "藏书",
+      "馆藏量"
+    ]
+  },
+  {
+    "category": "学校概况",
+    "title": "学校师资概况",
+    "text": "校方主页列出专任教师2400余人，其中国家和省部级人才220余人，两院院士6人。",
+    "url": "https://www.zjut.edu.cn/",
+    "keys": [
+      "师资",
+      "教师人数",
+      "院士",
+      "专任教师"
+    ]
+  }
+]

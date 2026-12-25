@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>问迹 · 浙工大校园助手</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,">
+</head><body>
+<aside id="rail"><div class="logo"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="14" fill="#106b57"/><path fill="#e9f6bd" d="M9 32 19 10l4 12 12-5-10 17-4-9z"/><circle cx="31" cy="11" r="3" fill="#fff"/></svg>问迹</div>
+<button class="new" data-act="new">＋　新对话</button><nav id="nav"></nav>
+<div class="railfoot"><div class="avatar">浙</div><div><strong>浙江工业大学</strong><small>个人工作区</small></div></div>
+</aside>
+<main><header><button id="menu" data-act="menu" aria-label="切换导航">☰</button><strong id="page"></strong><span class="push" id="date"></span><button class="plain" data-act="help" title="使用帮助" aria-label="使用帮助">?</button></header>
+<div id="body">
+<section id="assistant">
+<div id="hero"><div class="hero-copy"><div class="eyebrow">WENJI　 /　 CAMPUS AGENT</div><h1 id="greeting"></h1><p>查资料、排课表，或把一份作业拆成可完成的任务。</p></div></div>
+<div id="messages" aria-live="polite"></div>
+<div id="composer"><textarea id="question" maxlength="1800" rows="3" placeholder="说说你想完成的事…" aria-label="输入问题或任务"></textarea>
+<div class="toolbar"><select id="model" aria-label="执行模式"><option value="local">本地工具</option></select>
+<button class="tools" data-act="help">工具箱</button><span class="push hint">Enter 发送</span><button id="send" data-act="send" aria-label="发送"></button></div></div>
+<small id="privacy" hidden>模型模式会发送近期对话和工具查到的资料，可能产生费用。请勿输入敏感信息。</small><div id="quick"></div>
+</section><section id="content" hidden></section></div>
+</main>
+<dialog id="modal"><div id="box"></div></dialog><div id="toast" role="status"></div>
+<script src="/app.js"></script></body></html>
